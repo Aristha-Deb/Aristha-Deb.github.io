@@ -18,8 +18,6 @@ sections:
     content:
       title: Deep Learning for High-Dimensional PDEs
       text: |-
-        *MA 59500 course project, with A. Fessler, Y. Bai, and A. Dohadwala.*
-
         Implemented the deep BSDE method, reformulating semilinear parabolic PDEs as backward stochastic differential equations and approximating the solution gradient at each time step with fully connected neural networks trained by Adam.
 
         - Reached arbitrarily low relative errors on a high-dimensional nonlinear Black–Scholes equation with counterparty default risk.
