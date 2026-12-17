@@ -74,8 +74,8 @@ sections:
       text: |-
         **President and Graduate AWM Mentor**, [Association for Women in Mathematics, Purdue Chapter](https://sites.google.com/site/awmpurduechapter/home), Purdue University (July 2025 – present).
 
-        - Lead the chapter board and organize workshops that bring researchers, industry experts, and graduate students together for Q&A panels and interactive events.
-        - Mentor first-year graduate students through the AWM mentoring program, providing guidance on onboarding and their areas of research.
+        - Leading the chapter board and organizing workshops that bring researchers, industry experts, and graduate students together for Q&A panels and interactive events.
+        - Mentoring first-year graduate students through the AWM mentoring program, providing guidance on onboarding and their areas of research.
     design:
       columns: "1"
 ---
