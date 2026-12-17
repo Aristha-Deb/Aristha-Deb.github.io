@@ -61,6 +61,7 @@ sections:
     content:
       title: Conferences attended
       text: |-
+        - *American Geophysical Union (AGU) Fall Meeting* (December 2026), Nonlinear Geophysics Poster Session, Moscone Center, San Francisco, CA. Poster: “An Iterative SINDy-EnKF Framework for Joint State Estimation and Learning of Governing Equations.”
         - *Mathematics and Statistics in Industry: Workshop and Panel Discussion* (2025), Purdue University.
         - *Scientific Machine Learning: Theory, Algorithms, and Applications* (September 27–28, 2025), Purdue University.
     design:
@@ -71,7 +72,10 @@ sections:
     content:
       title: Service
       text: |-
-        President of the [Association for Women in Mathematics, Purdue Chapter](https://sites.google.com/site/awmpurduechapter/home), Purdue University (2026).
+        **President and Graduate AWM Mentor**, [Association for Women in Mathematics, Purdue Chapter](https://sites.google.com/site/awmpurduechapter/home), Purdue University (July 2025 – present).
+
+        - Lead the chapter board and organize workshops that bring researchers, industry experts, and graduate students together for Q&A panels and interactive events.
+        - Mentor first-year graduate students through the AWM mentoring program, providing guidance on onboarding and their areas of research.
     design:
       columns: "1"
 ---
