@@ -48,10 +48,6 @@ footer .powered-by {
   object-position: center;
 }
 
-/* Keep the About and Research Interests headings free of leading icons. */
-#section-resume-biography-3 .flex.items-center.gap-4.mb-8 > div:first-child {
-  display: none;
-}
 
 /* Separate neighboring content blocks with a subtle, responsive rule. */
 .hbb-section.section-divider::after,
@@ -70,93 +66,6 @@ footer .powered-by {
   }
 }
 
-/* Present the home research CTA as a simple underlined text link. */
-#section-resume-biography-3 a.inline-flex.items-center.px-4.py-2 {
-  display: inline;
-  padding: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  color: inherit !important;
-  font-size: inherit;
-  font-weight: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-}
-
-#section-resume-biography-3 a.inline-flex.items-center.px-4.py-2 svg {
-  display: none;
-}
-
-#section-resume-biography-3 {
-  padding-bottom: 1rem !important;
-}
-
-#home-skills {
-  padding-block: 1rem !important;
-  padding-bottom: 2.5rem !important;
-  background-color: #f5f1ed;
-  border-top: 0 !important;
-}
-
-
-#home-skills > .max-w-prose {
-  width: min(var(--site-content-max-width), calc(100% - var(--site-content-gutter) - var(--site-content-gutter)));
-  max-width: var(--site-content-max-width);
-  margin-inline: auto;
-  padding-inline: 0 !important;
-}
-
-#home-skills .prose h3 {
-  margin-bottom: 1rem !important;
-  font-size: 1.25rem;
-  line-height: 1.5;
-  text-align: left;
-}
-
-#home-skills .prose ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-#home-skills .prose {
-  width: 66.6667%;
-  margin-left: 33.3333%;
-}
-
-#home-skills .prose li {
-  margin: 0;
-}
-
-#home-skills h1,
-#home-skills h2,
-#home-skills h3,
-#home-skills p {
-  color: var(--color-neutral-950);
-}
-
-.dark #home-skills {
-  background-color: #252323;
-}
-
-
-.dark #home-skills h1,
-.dark #home-skills h2,
-.dark #home-skills h3,
-.dark #home-skills p {
-  color: var(--color-neutral-50);
-}
-
-@media (max-width: 767px) {
-  #home-skills .prose {
-    width: 100%;
-    margin-left: 0;
-  }
-}
 
 /* The source is 152px square; 251px renders it 65% larger. */
 #wasserstein-gan .prose img {
@@ -166,33 +75,6 @@ footer .powered-by {
   margin: 1.5rem auto;
 }
 
-/* Remove the pill treatment from research-interest labels. */
-#section-resume-biography-3 [class~="md:col-span-8"] [class*="rounded-full"] {
-  padding: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-}
-
-/* Static home background color (light/dark). */
-#section-resume-biography-3 {
-  background-color: #f5f1ed;
-}
-
-
-#section-resume-biography-3 h1,
-#section-resume-biography-3 h2,
-#section-resume-biography-3 h3,
-#section-resume-biography-3 p,
-#section-resume-biography-3 .text-gray-900,
-#section-resume-biography-3 .text-gray-800 {
-  color: var(--color-neutral-950);
-}
-
-.dark #section-resume-biography-3 {
-  background-color: #252323;
-}
 
 
 
@@ -209,12 +91,192 @@ footer .powered-by {
   margin-top: 1rem;
 }
 
-.dark #section-resume-biography-3 h1,
-.dark #section-resume-biography-3 h2,
-.dark #section-resume-biography-3 h3,
-.dark #section-resume-biography-3 p,
-.dark #section-resume-biography-3 .text-gray-900,
-.dark #section-resume-biography-3 .text-gray-800 {
-  color: var(--color-neutral-50);
+/* ------------------------------------------------------------------
+   Homepage: layout, type scale and colors.
+   Type scale: name 3rem, section headings 1.5rem, body 1.125rem,
+   tags 1rem. Skills share the bio's right-hand column.
+   ------------------------------------------------------------------ */
+:root {
+  --home-bg: #f5f1ed;
+  --home-text: var(--color-neutral-900);
+  --home-muted: var(--color-neutral-600);
+  --home-max: 80rem;
 }
 
+.dark {
+  --home-bg: #252323;
+  --home-text: var(--color-neutral-50);
+  --home-muted: var(--color-neutral-300);
+}
+
+/* One continuous background, footer included. */
+body:has(#section-resume-biography-3),
+body:has(#section-resume-biography-3) .page-footer,
+#section-resume-biography-3,
+#home-skills {
+  background-color: var(--home-bg) !important;
+}
+
+#home-skills {
+  border-top: 0 !important;
+}
+
+/* Less empty space above the bio. */
+#section-resume-biography-3 {
+  padding-block: 0 !important;
+}
+
+#section-resume-biography-3 .resume-biography {
+  padding-top: clamp(2.5rem, 6vw, 5rem) !important;
+  padding-bottom: 0 !important;
+}
+
+/* Left column: name, role, affiliation. */
+#section-resume-biography-3 h1 {
+  font-size: clamp(2.25rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--home-text) !important;
+}
+
+#section-resume-biography-3 [class~="md:col-span-4"] p {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--home-muted) !important;
+}
+
+#section-resume-biography-3 [class~="md:col-span-4"] p a {
+  color: inherit;
+}
+
+/* Section headings: About, Research Interests, Skills all match. */
+#section-resume-biography-3 h2,
+#section-resume-biography-3 h3,
+#home-skills .prose h3 {
+  margin: 0 !important;
+  font-size: 1.5rem !important;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--home-text) !important;
+}
+
+#section-resume-biography-3 .flex.items-center.gap-4.mb-8 {
+  margin-bottom: 0.75rem !important;
+}
+
+/* Hide the theme's heading icons. */
+#section-resume-biography-3 .flex.items-center.gap-4.mb-8 > div:first-child {
+  display: none;
+}
+
+/* Bio text. */
+#section-resume-biography-3 .prose {
+  font-size: 1.125rem !important;
+  line-height: 1.7;
+  color: var(--home-text) !important;
+}
+
+#section-resume-biography-3 .mb-12 {
+  margin-bottom: 1.25rem !important;
+}
+
+/* "Explore Research" as a plain text link. */
+#section-resume-biography-3 a[href="/research/"].inline-flex {
+  display: inline;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+  color: var(--home-text) !important;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+#section-resume-biography-3 a[href="/research/"].inline-flex svg {
+  display: none;
+}
+
+#section-resume-biography-3 .mb-16 {
+  margin-bottom: 2.5rem !important;
+}
+
+/* Tag lists: research interests and skills, same size and spacing. */
+#section-resume-biography-3 [class~="md:col-span-8"] .flex-wrap {
+  gap: 0.5rem 1.5rem !important;
+}
+
+#section-resume-biography-3 [class~="md:col-span-8"] [class*="rounded-full"],
+#home-skills .prose li {
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-size: 1rem !important;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--home-muted) !important;
+}
+
+/* Skills: put them in the same 12-column grid as the bio. */
+#home-skills {
+  padding-block: 2.5rem 1rem !important;
+}
+
+body:has(#section-resume-biography-3) .page-footer footer {
+  margin-top: clamp(2rem, 4vw, 3rem) !important;
+}
+
+#home-skills > .max-w-prose {
+  display: grid !important;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 2rem;
+  width: min(var(--home-max), calc(100% - 2rem)) !important;
+  max-width: none !important;
+  margin-inline: auto;
+  padding-inline: 0 !important;
+}
+
+#home-skills .prose {
+  grid-column: 5 / -1;
+  width: auto;
+  max-width: none;
+  margin: 0;
+}
+
+#home-skills .prose ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+
+#home-skills .prose li {
+  margin: 0;
+}
+
+#home-skills .prose li::marker {
+  content: none;
+}
+
+@media (max-width: 767px) {
+  #home-skills > .max-w-prose {
+    display: block !important;
+  }
+
+  #home-skills {
+    padding-top: 1.5rem !important;
+  }
+
+  #section-resume-biography-3 [class~="md:col-span-4"] p:first-of-type {
+    font-size: 1.125rem;
+  }
+}
